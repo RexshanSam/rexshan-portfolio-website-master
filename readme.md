@@ -42,6 +42,7 @@ src/
 
 
 * **Live Link of Rexshan Inner Portfolio Website:** * (https://rexshan-portfolio-inner-site-master.vercel.app/)
+* **Live Link Of Rexshan Portfolio Master Website:** * (https://rexshan-portfolio-website-master.vercel.app/)
 
 
 # Clone the repository
