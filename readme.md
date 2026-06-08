@@ -1,29 +1,53 @@
-# henryheffernan.com
+# 🌐 Immersive 3D Developer Portfolio Platform
 
-This is one of two repositories created for my portfolio website <a href="https://henryheffernan.com/"><samp>henryheffernan.com</samp></a>. If you are looking for the 2D OS repository you can find it <a href="https://github.com/henryjeff/portfolio-inner-site"><samp>here</samp></a>! Thanks for taking the time to check this out. If you have any questions of comments, feel free to shoot me an email at <samp><a href="mailto:henryheffernan@gmail.com">henryheffernan@gmail.com</a></samp> or you can DM me on twitter <a href="https://twitter.com/henryheffernan"><samp>@henryheffernan</samp></a>.
+A high-performance, interactive 3D personal portfolio application built using WebGL, Three.js, and React. This project replaces the traditional static resume layout with an immersive graphical environment, seamlessly bridging the gap between modern UI engineering and low-level computer graphics to deliver a deeply memorable presentation.
 
-<br>
+---
 
-To setup a dev environment:
+## 🛠️ Tech Stack & Core Architecture
 
-```bash
+* **Framework & Language:** React, TypeScript, Babel
+* **Graphics Engine:** WebGL via Three.js (with custom GLSL Shaders)
+* **Animation & Motion:** GSAP (GreenSock Animation Platform), Tween.js
+* **Asset Optimization:** Webpack configuration (Split `common`, `dev`, `prod` layers)
+* **Backend Utilities:** Express (Node.js) server for static production builds
+
+---
+
+## ✨ Key Features
+
+* **Interactive 3D Scene & Environment:** A fully explorable multi-layered virtual room featuring baked models, physical hitboxes, and responsive cursor mechanics.
+* **Custom GLSL Shaders:** Hardware-accelerated visual effects, custom mathematical waves, particle fields (such as dynamic coffee steam), and screen static filters.
+* **Cinematic Camera Controls:** Mathematically precise camera keyframes and fluid transitions that react dynamically to user navigation and interactions.
+* **Stateful Audio System:** An ambient sound manager that dynamically handles layered background soundtracks, interactive keyboard/mouse click effects, and radio sound cues.
+* **Responsive React UI Overlay:** A sleek, retro-modern HTML interface shell floating gracefully on top of the WebGL canvas, providing essential accessibility toggles (Mute, FreeCam, Info panels).
+
+---
+
+## 📂 Repository Structure
+
+```text
+src/
+├── Application/         # Core WebGL lifecycle, renderer, & graphics engine setup
+│   ├── Audio/           # Ambient & reactive sound asset management systems
+│   ├── Camera/          # Cinematic viewport rigs & keyframe trajectories
+│   ├── Shaders/         # Custom GLSL vertex and fragment shader sources
+│   ├── UI/              # React components overlay, styling, and UI state triggers
+│   ├── Utils/           # Event emitters, dimension trackers, timing engines, and loaders
+│   └── World/           # 3D meshes, environment layouts, baking adjustments, and hitboxes
+├── server/              # Express backend configured to securely serve production builds
+└── bundler/             # Tailored Webpack development and production configuration modules
+
+
+
 # Clone the repository
+git clone [https://github.com/RexshanSam/rexshan-portfolio-website-master.git](https://github.com/RexshanSam/rexshan-portfolio-website-master.git)
 
-# Install dependencies 
-npm i
+# Navigate into the project folder
+cd rexshan-portfolio-website-master
 
-# Run the local dev server
+# Install all project dependencies
+npm install
+
+# Start the local development server
 npm run dev
-```
-
-To serve a production build:
-
-```bash
-# Install dependencies if not already done - 'npi i'
-
-# Build for production
-npm run build
-
-# Serve the build using express
-npm start
-```
